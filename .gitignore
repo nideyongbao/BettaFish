@@ -100,17 +100,17 @@ celerybeat.pid
 # SageMath parsed files
 *.sage.py
 
-# ==== 环境和IDE ====
-# Environments
-.env
-.venv
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
-conda_env/
-pytorch_python11/
+# # ==== 环境和IDE ====
+# # Environments
+# .env
+# .venv
+# env/
+# venv/
+# ENV/
+# env.bak/
+# venv.bak/
+# conda_env/
+# pytorch_python11/
 
 # Spyder project settings
 .spyderproject
